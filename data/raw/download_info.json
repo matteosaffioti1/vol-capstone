@@ -1,0 +1,20 @@
+{
+  "downloaded_on": "2026-12-03 12:01",
+  "sample": [
+    "2000-01-01",
+    "2026-11-30"
+  ],
+  "yfinance_version": "0.2.66",
+  "tickers": {
+    "SP500": "^GSPC",
+    "EUROSTOXX50": "^STOXX50E",
+    "DAX": "^GDAXI",
+    "FTSE100": "^FTSE",
+    "NIKKEI225": "^N225",
+    "IBEX35": "^IBEX",
+    "FTSEMIB": "FTSEMIB.MI",
+    "BOVESPA": "^BVSP",
+    "IPC": "^MXX"
+  },
+  "vix_source": "FRED VIXCLS"
+}
